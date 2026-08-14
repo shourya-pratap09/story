@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Veduu ❤️</title>
+
+   <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="hero">
+
+    <h3 class="small-title">For</h3>
+
+    <h1 class="main-title">Veduu ❤️</h1>
+
+    <p class="subtitle">
+        One Year.<br>
+        365 Days.<br>
+        Infinite Memories.
+    </p>
+
+    <button id="beginBtn">
+        Begin Our Story
+    </button>
+
+</div>
+
+
+<!-- STORY INTRO LOADER -->
+<div id="storyLoader" class="story-loader hidden">
+
+    <div class="story-loader-content">
+
+        <p class="story-loader-kicker">
+            OUR STORY
+        </p>
+
+        <h2>
+            is about to begin...
+        </h2>
+
+        <div class="story-loader-line">
+            <div id="storyLoaderFill"></div>
+        </div>
+
+        <p id="storyLoaderText">
+            Just a moment...
+        </p>
+
+    </div>
+
+</div>
+
+
+<section id="story" class="hidden">
+
+    <div class="book-page">
+
+        <p class="chapter" id="chapterTitle">
+            CHAPTER I
+        </p>
+
+        <h1 id="pageTitle">
+            The Beginning
+        </h1>
+
+        <div class="divider"></div>
+
+        <p class="story-text" id="storyText">
+
+            Once, two ordinary people crossed paths.
+
+            <br><br>
+
+            Neither of them knew that one conversation,
+            one smile,
+            and one little "hello"
+            would quietly become the beginning of something
+            they would never want to forget.
+
+        </p>
+
+        <button id="nextBtn">
+            Continue →
+        </button>
+
+        <div class="progress">
+            <span id="pageNumber">
+                Page 1 / 3
+            </span>
+        </div>
+
+    </div>
+    
+</section>
+
+
+<div id="memoryTransition" class="memory-transition hidden">
+
+    <div class="memory-transition-content">
+
+        <div class="transition-heart">♥</div>
+
+        <p id="memoryTransitionText">
+            Some stories are meant to be remembered...
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- ===================== GALLERY ===================== -->
+
+<section id="gallery" class="hidden">
+
+    <h2 class="gallery-title">
+        Some Memories Are Better Seen Than Read.
+    </h2>
+
+    <p class="gallery-subtitle">
+        Every picture carries a heartbeat that words could never completely describe.
+    </p>
+
+    <div class="gallery-grid">
+
+        <img src="images/1.jpeg" class="photo">
+        <img src="images/2.jpeg" class="photo">
+        <img src="images/3.jpeg" class="photo">
+        <img src="images/4.jpeg" class="photo">
+        <img src="images/5.jpeg" class="photo">
+        <img src="images/6.jpeg" class="photo">
+
+    </div>
+    <button id="musicBtn">
+    🎵 Play Our Song
+    </button>
+    
+    <button id="timelineBtn">
+        Continue Our Journey →
+    </button>
+
+</section>
+
+<!-- ===================== LIGHTBOX ===================== -->
+
+<div id="lightbox" class="lightbox hidden">
+
+    <span id="closeLightbox">&times;</span>
+
+    <img id="lightboxImage" src="" alt="Memory">
+
+</div>
+
+<section id="loadingScreen" class="hidden">
+
+    <div class="loader-box">
+
+        <h2>Loading Our Journey... ❤️</h2>
+
+        <p>
+            Revisiting 365 beautiful days...
+        </p>
+
+        <div class="loading-bar">
+
+            <div id="loadingFill"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================== TIMELINE ===================== -->
+
+<section id="timeline" class="hidden">
+
+    <h2 class="timeline-title">
+        365 Days of Us
+    </h2>
+
+    <p class="timeline-subtitle">
+        Some dates never become old. They simply become more precious.
+    </p>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="circle"></div>
+            <div class="content">
+                <h3>23 April 2025 ❤️</h3>
+                <p>The day my world quietly found its favorite person.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle"></div>
+            <div class="content">
+                <h3>Our First Memories 📸</h3>
+                <p>The beginning of countless smiles and beautiful moments.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle"></div>
+            <div class="content">
+                <h3>Every Fight, Every Patch-up 🤍</h3>
+                <p>Every misunderstanding taught us to love each other a little better.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle"></div>
+            <div class="content">
+                <h3>4 August 2025 ❤️</h3>
+                <p> And now One year later... and if life asked me again, I'd still choose you without thinking twice.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button id="letterBtn">
+        Read My Letter →
+    </button>
+
+</section> <!-- timeline ends -->
+
+
+<!-- ================= HEART LOADING ================= -->
+
+<!-- ================= HEART LOADER ================= -->
+
+<section id="heartLoader" class="hidden">
+
+    <div class="heart-loader-box">
+
+        <h2>Loading Our Love...</h2>
+
+        <div class="heart-wrapper">
+
+            <div class="heart">
+                ♥
+            </div>
+
+        </div>
+
+        <p id="loadingPercent">0%</p>
+
+        <div class="loading-track">
+
+            <div id="heartProgress"></div>
+
+        </div>
+
+        <p class="loading-text">
+            Just a little more... ❤️
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PASSWORD SCREEN ================= -->
+
+<section id="passwordScreen" class="hidden">
+
+    <div class="password-box">
+
+        <div class="password-memory">
+
+            <div class="memory-frame">
+
+                <img
+                    src="images/7.jpeg"
+                   
+                >
+
+            </div>
+
+            <p class="memory-caption">
+                A little memory before you enter... ❤️
+            </p>
+
+        </div>
+
+
+        <div class="password-content">
+
+            <div class="password-heart">
+                ♥
+            </div>
+
+            <h2>One Little Secret...</h2>
+
+            <p class="password-intro">
+                Before you enter my letter,<br>
+                prove that you know us. 👀
+            </p>
+
+            <div class="password-dots">
+
+                <span id="dot1"></span>
+                <span id="dot2"></span>
+                <span id="dot3"></span>
+                <span id="dot4"></span>
+
+            </div>
+
+            <p id="passwordMessage">
+                Enter the secret code
+            </p>
+
+            <div class="number-pad">
+
+                <button class="number-btn" data-number="1">1</button>
+                <button class="number-btn" data-number="2">2</button>
+                <button class="number-btn" data-number="3">3</button>
+
+                <button class="number-btn" data-number="4">4</button>
+                <button class="number-btn" data-number="5">5</button>
+                <button class="number-btn" data-number="6">6</button>
+
+                <button class="number-btn" data-number="7">7</button>
+                <button class="number-btn" data-number="8">8</button>
+                <button class="number-btn" data-number="9">9</button>
+
+                <button
+                    class="number-btn clear-btn"
+                    id="clearPassword"
+                >
+                    C
+                </button>
+
+                <button
+                    class="number-btn"
+                    data-number="0"
+                >
+                    0
+                </button>
+
+                <button
+                    class="number-btn enter-btn"
+                    id="passwordEnter"
+                >
+                    ✓
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= LIGHTBOX ================= -->
+
+<div id="lightbox" class="lightbox hidden">
+
+    <span id="closeLightbox">&times;</span>
+
+    <img id="lightboxImage">
+
+</div>
+
+
+<!-- ================= LETTER ================= -->
+
+<section id="letter" class="hidden">
+
+    <div class="letter-paper">
+
+        <h2 class="letter-title">
+            To The Girl Who Changed Everything...
+        </h2>
+
+        <div id="letterText" class="letter-text">
+        </div>
+
+        <div class="letter-controls">
+
+            <button id="prevLetterBtn">
+                ← Previous
+            </button>
+
+            <span id="letterPage">
+                Page 1 / 6
+            </span>
+
+            <button id="skipBtn">
+                Skip ⏩
+            </button>
+
+            <button id="nextLetterBtn">
+                Continue →
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= LETTER ================= -->
+
+
+    <div id="lightbox" class="lightbox hidden">
+
+    <span id="closeLightbox">&times;</span>
+
+    <img id="lightboxImage">
+
+    </div>
+
+    <section id="letter" class="hidden">
+
+    <div class="letter-paper">
+
+        <h2 class="letter-title">
+            To The Girl Who Changed Everything...
+        </h2>
+
+        <div id="letterText" class="letter-text">
+
+        </div>
+        <div class="letter-controls">
+
+    <button id="prevLetterBtn">
+        ← Previous
+    </button>
+
+    <span id="letterPage">
+        Page 1 / 6
+    </span>
+    <button id="skipBtn">
+    Skip ⏩
+    </button>
+    <button id="nextLetterBtn">
+        Continue →
+    </button>
+
+</div>
+</div>
+</section>
+
+<section id="proposal" class="hidden">
+
+    <div class="proposal-box">
+
+        <h2 class="proposal-title">
+            One Last Question...
+        </h2>
+
+        <p class="proposal-text">
+            If life gave me a chance to fall in love all over again...
+
+            <br><br>
+
+            I'd still search for youuu bbe.
+
+            <br><br>
+
+            In every lifetime.
+
+            Every universe.
+
+            Every version of me.
+
+            And as I said... we'll end up together forever.
+        </p>
+
+        <h1 class="proposal-question">
+            Will you keep choosing me,
+            just like I will always choose you? 
+            and love me like i do (dhikhna chaiye woh mujhe samje)
+            ❤️
+        </h1>
+
+        <button id="endingBtn">
+            Always →
+        </button>
+
+    </div>
+
+    </div>
+</section>
+
+<section id="ending" class="hidden">
+
+    <div class="ending-content">
+
+        <h1 class="ending-title">
+            Happy One Year,
+            Vibluu ❤️🧿🫂💗
+        </h1>
+
+        <p class="ending-text">
+
+            Thank you so much babee..
+
+            <br><br>
+
+            For every smile.
+
+            <br>
+
+            Every laugh.
+
+            <br>
+
+            Every memory.
+
+            <br>
+
+            Every lesson.
+
+            <br>
+
+            Every moment you chose to stay.
+
+            <br><br>
+
+            If this little website could hold even one percent of what I feel for you...
+
+            then it has already done its jobbb babeeee ,...
+
+            <br><br>
+
+            I hope whenever life feels heavy,
+
+            you come back here,
+
+            read these pages again,
+
+            and remember...
+
+            someone mere jaisi naa cheez 😅 loved you with his whole heart.
+
+        </p>
+
+        <h2 class="ending-sign">
+
+            Foreverr Yours ♾️❤️,
+
+            <br><br>
+
+            bandaru ❤️
+
+        </h2>
+
+        <div class="the-end">
+
+            ✨ The End ✨
+
+        </div>
+
+    </div>
+
+
+</section>
+
+<audio id="bgMusic" loop>
+    <source src="music/our-song.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="loveStorySong">
+    <source src="music/love story song.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+
+
+</body>
+</html>
